@@ -1,9 +1,13 @@
 # [eliadil-SpigPlugs](https://github.com/eliadil-SpigPlugs) common elements Wiki
+---
 
-This Wiki covers elements and concepts appearing in most of our plugins. 
 
-It is used as a reference material for other Wikis.
+## Goal
+This Wiki covers elements and concepts appearing in most of our plugins.  
+It aims to be a reference point for Wikis in other repositories.
 
-* General plugin directory structure
-* Config syntax and types
+
+## Table of content
+* Plugin directory structure
+* Config syntax and components
 * NBT config syntax
