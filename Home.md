@@ -1,5 +1,6 @@
 # [eliadil-SpigPlugs](https://github.com/eliadil-SpigPlugs) Commons Wiki
----
+***
+
 
 
 ## Goal
@@ -8,6 +9,6 @@ It aims to be a reference point for Wikis in other repositories.
 
 
 ## Table of content
-* Plugin directory structure
+* [Plugin directory structure](https://github.com/eliadil-SpigPlugs/Commons/wiki/Plugin-directory-structure)
 * Config syntax and components
 * NBT config syntax
