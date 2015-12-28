@@ -35,3 +35,12 @@ Additionaly, you should find any player-facing messages here, so you can configu
 
 * There might be other config files in this folder. Sometimes it makes sense to extract a section of settings into separate file, for clarity. Any additional config files will be described per-plugin, in appropriate Wiki.
 
+### Database subfolder
+
+This folder will hold the SQLite database file, if plugin operates in SQLite database mode. If plugin doesn't require a database at all, the folder won't be created.
+
+* `PluginName.db` - database file. Will not be created if plugin operates in MySQL mode from the start.
+
+### Nbt subfolder
+
+This folder holds yml files that represent the NBT structure. They are mostly used to store item custom data, eg. custom display name with colors and placeholders, lore, enchantments, flags, etc. In depth explanation of this feature can be found HERE.
