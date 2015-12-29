@@ -55,7 +55,7 @@ Some plugins might add additional components - description will be provided in a
                 * *required when* - `click.action` is present
     * Example :
     
-        ```YAML
+        ```
         name: 'say-hello'
         hover:
           action: 'show_text'
@@ -65,13 +65,39 @@ Some plugins might add additional components - description will be provided in a
           value: '/say hello'
         ```
         
-        ```YAML
+        ```
         name: 'hover-info-only'
         hover:
           action: 'show_text'
           value: '&bClicking does nothing'
         ```
 * **ItemStack Component**
+    * Description : Represents an item stack that can be created and given to a player. Or used in some other way. 
+    * Value :
+        * `name:` (*String Component*) - unique id of a button; way to recognize it between other
+                * *allowed values* - all minecraft block/item names, without the minecraft: part. Refer to http://minecraft.gamepedia.com/Data_values/Block_IDs
+        * `count:` (*Integer Component*, *optional*) - how many items in a stack. Defaults to 1 if not provided.
+        * `damage:` (*Integer Component*, *optional*) - the damage value of the item (eg. wool colors). Defaults to 0.
+        * `nbt:` (*String Component*, *optional*) - a name of a file from `nbt` subfolder that will represent tag values of this itemstack.
+    * Example :
+    
+        ```
+        name: 'sugar'
+        count: 20
+        damage: 0
+        nbt: 'sugar-fuel-icon'
+        ```
+        
+        ```
+        name: 'packed_ice'
+        count: 64
+        damage: 0
+        ```
+        
+        ```
+        name: 'furnace'
+        count: 64
+        ```
 * **PotionEffect Component**
 
 ### Other Components
