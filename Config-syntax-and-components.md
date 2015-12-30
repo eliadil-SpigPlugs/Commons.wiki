@@ -13,6 +13,7 @@ For example, let's take a simple config. It only has one single node, with key `
 All basic componets are listed below. They are separated into few sections. Few of them provide a custom behavior.  
 Some plugins might add additional components - description will be provided in appropriate Wiki.
 
+
 ### Simple Components
 
 * **String Component** 
@@ -20,23 +21,28 @@ Some plugins might add additional components - description will be provided in a
     * Example :
         * `exampleOne: string value`
         * `exampleTwo: 'String Value with ticks~!'`
+
 * **Integer Component**
     * Value : Integer
     * Example :
         * `exampleOne: 12344234`
         * `exampleTwo: -8765`
+
 * **Double Component**
     * Value : Floating point number
     * Example :
         * `exampleOne: 12344234.234`
         * `exampleTwo: -8765.00`
+
 * **Boolean Component**
     * Value : true or false
     * Example :
         * `exampleOne: true`
         * `exampleTwo: false`
       
+      
 ### Complex Components
+
 * **Button Component**
     * Description : Represents a button used in minecraft chat window - click + hover functionality of tellraw. Additionally, the text values (that are in any way visible to the user) support placeholders, in detail covered HERE.
     * Value :
@@ -71,6 +77,7 @@ Some plugins might add additional components - description will be provided in a
           action: 'show_text'
           value: '&bClicking does nothing'
         ```
+        
 * **ItemStack Component**
     * Description : Represents an item stack that can be created and given to a player. Or used in some other way. 
     * Value :
@@ -98,6 +105,7 @@ Some plugins might add additional components - description will be provided in a
         name: 'furnace'
         count: 64
         ```
+        
 * **PotionEffect Component**
     * Description : Represents a potion effect that can be used in various custom scenarios - eg. if a plugin would like to buff player on killing villagers, it would use this component to make the buff cofigurable.
     * Value :
@@ -116,7 +124,10 @@ Some plugins might add additional components - description will be provided in a
         ambient: 'false'
         particles: 'true'
         ```
+        
+        
 ### Other Components
+
 * **Message Component**
     * Description : This component is a specialized verion of String Component. Mostly used for messages sent to players or console. It will colorize the message.
       It can contain placeholders, that will be replaced with proper value before message is sent, for example :  
@@ -185,3 +196,5 @@ Some plugins might add additional components - description will be provided in a
           ambient: 'false'
           particles: 'true'
         ```
+        
+        
